@@ -1,4 +1,4 @@
-# Survey tool options to use during the Intermediate Git and GitHub course
+## Survey tool options to use during the Intermediate Git and GitHub course
 
 This wiki is developed based on issue [#58](https://github.com/ImperialCollegeLondon/intermediate_grad_school_git_course/issues/58).
 
