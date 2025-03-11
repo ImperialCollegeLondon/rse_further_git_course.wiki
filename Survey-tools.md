@@ -34,12 +34,12 @@ https://www.menti.com/aleiadx398v9
 
  2. Belinda has downloaded a Git repository from a colleague to start her research. She runs "git log" to see the development history of the code. The most recent commit catches her eye and she uses "git show" to see what code changes were made. After mulling things over she thinks this commit has introduced a bug. She runs "git reset --hard HEAD^" to remove the most recent commit then gets on with her work developing the code. Was this a good idea?
  - Yes
- - No
+ - No   <--- Correct answer
 
 3. When resolving a merge conflict which version of the code should you keep?
 - The version from master (the original is always best)
 - The version from my branch (I need my changes included)
-- Not necessarily either
+- Not necessarily either   <--- Correct answer
 
 4. Pick the false statement.
 - A good README file helps others find and use my code
@@ -48,7 +48,7 @@ https://www.menti.com/aleiadx398v9
 - Without a CITATION file people won't know how to cite my work
 
 5. You have copies of the same repository on two different computers and on GitHub. You make a new branch then add some commits to the repository on computer A. What commands would you need to run to get the new branch on computer B?
-- On A: "git push -u origin branch", On B: "git fetch" and "git checkout branch"
+- On A: "git push -u origin branch", On B: "git fetch" and "git checkout branch"   <--- Correct answer
 - On A: "git pull -u origin branch", On B: "git push"
 - On A: "git push -u origin branch", On B: "git clone"
 - On A: "git push -u origin branch", On B: "git pull -u origin branch"
