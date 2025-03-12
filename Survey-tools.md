@@ -18,6 +18,8 @@ This wiki is developed based on issue [#58](https://github.com/ImperialCollegeLo
     - Repeat the above to launch each question in the poll
 - Test the [Adaptive Card Code](https://www.reddit.com/r/AutomateYourself/comments/12agf4g/help_automate_a_weekly_poll_in_a_teams_chat_using/) for scripted Teams chat polls.
 
+Note: Some students couldn't see the polls, only saw this message "To see this poll, go back to your meeting or the Polls app"
+
 ## Using Mentimeter (preferable during in-person delivery of the course)
 
 There is a draft version of this (not all text from questions can fit - needs updating)
